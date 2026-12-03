@@ -1,0 +1,17 @@
+{
+    "test_samples": 10000,
+    "correct_predictions": 9896,
+    "incorrect_predictions": 104,
+    "accuracy": 0.9896,
+    "macro_precision": 0.9895743720806651,
+    "macro_recall": 0.9894945670337139,
+    "macro_f1": 0.9895122264827038,
+    "top3_accuracy": 0.9994,
+    "mean_confidence": 0.991398185363412,
+    "evaluation_seconds": 3.583479300024919,
+    "average_evaluation_ms_per_image": 0.35834793000249193,
+    "model_size_mb": 1.6162004470825195,
+    "device": "cpu",
+    "single_image_latency_ms": 0.5546749988570809,
+    "p95_latency_ms": 0.579269987065345
+}

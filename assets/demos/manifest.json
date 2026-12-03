@@ -1,0 +1,1076 @@
+{
+  "verification": "Chrome verification of InkSense V5.2 used original PNG bytes in default Scan (All 62, Automatic). The three document rows also record native Transcribe results. Ten Batch rows also record native queue results. Curated demos do not estimate general accuracy.",
+  "api_release": "v5.2",
+  "input_count": 15,
+  "items": [
+    {
+      "filename": "character-scan/digit-2.png",
+      "expected": "2",
+      "mode": "all",
+      "purpose": "Compare default All 62 recognition with the MNIST Digits-only specialist.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 8108,
+        "processing": "Genuine source glyph enlarged with bicubic sampling, ink polarity reversed and centered on white paper."
+      },
+      "sha256": "c6b711d06649617b50ba64b51e40f6190610780ddb9c68e50575055c821e5bc7",
+      "http_status": 200,
+      "actual": "2",
+      "digits_only": {
+        "http_status": 200,
+        "prediction": "2",
+        "confidence": 0.9995704293251038,
+        "alternatives": [
+          {
+            "character": "2",
+            "confidence": 0.9995704293251038
+          },
+          {
+            "character": "7",
+            "confidence": 0.00034618511563166976
+          },
+          {
+            "character": "3",
+            "confidence": 3.991055928054266e-05
+          },
+          {
+            "character": "1",
+            "confidence": 3.7940568290650845e-05
+          },
+          {
+            "character": "8",
+            "confidence": 5.1643792176037095e-06
+          }
+        ],
+        "model": "MNIST CNN V1",
+        "status": "confident",
+        "input_profile": "baseline",
+        "scan_cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        },
+        "bounding_box": [
+          181,
+          109,
+          124,
+          141
+        ],
+        "threshold": 104,
+        "foreground_ratio": 0.049577294685990335
+      },
+      "correct": true,
+      "preprocessing": {
+        "profile": "baseline",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.9700506329536438,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "2",
+          "confidence": 0.9700506329536438
+        },
+        {
+          "character": "z",
+          "confidence": 0.024750294163823128
+        },
+        {
+          "character": "Z",
+          "confidence": 0.005044263321906328
+        },
+        {
+          "character": "i",
+          "confidence": 0.00011611401714617386
+        },
+        {
+          "character": "7",
+          "confidence": 1.2230918400746305e-05
+        }
+      ],
+      "review_status": "confident"
+    },
+    {
+      "filename": "character-scan/digit-4.png",
+      "expected": "4",
+      "mode": "all",
+      "purpose": "Compare default All 62 recognition with the MNIST Digits-only specialist.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 1178,
+        "processing": "Genuine source glyph enlarged with bicubic sampling, ink polarity reversed and centered on white paper."
+      },
+      "sha256": "e9b183ee4d6b141c198157b61ca576879cc61eda548089f249fc98b838df2b4f",
+      "http_status": 200,
+      "actual": "4",
+      "digits_only": {
+        "http_status": 200,
+        "prediction": "4",
+        "confidence": 0.996572732925415,
+        "alternatives": [
+          {
+            "character": "4",
+            "confidence": 0.996572732925415
+          },
+          {
+            "character": "8",
+            "confidence": 0.0023436015471816063
+          },
+          {
+            "character": "6",
+            "confidence": 0.0005512287607416511
+          },
+          {
+            "character": "9",
+            "confidence": 0.00029557052766904235
+          },
+          {
+            "character": "0",
+            "confidence": 0.00013773427053820342
+          }
+        ],
+        "model": "MNIST CNN V1",
+        "status": "confident",
+        "input_profile": "baseline",
+        "scan_cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        },
+        "bounding_box": [
+          174,
+          122,
+          140,
+          128
+        ],
+        "threshold": 98,
+        "foreground_ratio": 0.03782608695652174
+      },
+      "correct": true,
+      "preprocessing": {
+        "profile": "baseline",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.5724517107009888,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "4",
+          "confidence": 0.5724517107009888
+        },
+        {
+          "character": "H",
+          "confidence": 0.16537858545780182
+        },
+        {
+          "character": "y",
+          "confidence": 0.09215280413627625
+        },
+        {
+          "character": "Y",
+          "confidence": 0.07841617614030838
+        },
+        {
+          "character": "g",
+          "confidence": 0.024431901052594185
+        }
+      ],
+      "review_status": "review"
+    },
+    {
+      "filename": "character-scan/digit-7.png",
+      "expected": "7",
+      "mode": "all",
+      "purpose": "Compare default All 62 recognition with the MNIST Digits-only specialist.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 5372,
+        "processing": "Genuine source glyph enlarged with bicubic sampling, ink polarity reversed and centered on white paper."
+      },
+      "sha256": "a032f10f64a37cf7acf5cdf9708b49eee38c2ffcaa641219f95121bfde6d3c35",
+      "http_status": 200,
+      "actual": "7",
+      "digits_only": {
+        "http_status": 200,
+        "prediction": "7",
+        "confidence": 0.9992862343788147,
+        "alternatives": [
+          {
+            "character": "7",
+            "confidence": 0.9992862343788147
+          },
+          {
+            "character": "9",
+            "confidence": 0.0003513911215122789
+          },
+          {
+            "character": "2",
+            "confidence": 0.00031869500526227057
+          },
+          {
+            "character": "3",
+            "confidence": 3.96381328755524e-05
+          },
+          {
+            "character": "1",
+            "confidence": 3.987964191765059e-06
+          }
+        ],
+        "model": "MNIST CNN V1",
+        "status": "confident",
+        "input_profile": "baseline",
+        "scan_cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        },
+        "bounding_box": [
+          187,
+          130,
+          88,
+          141
+        ],
+        "threshold": 96,
+        "foreground_ratio": 0.025440821256038647
+      },
+      "correct": true,
+      "preprocessing": {
+        "profile": "baseline",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.9995978474617004,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "7",
+          "confidence": 0.9995978474617004
+        },
+        {
+          "character": "i",
+          "confidence": 0.0001496597978984937
+        },
+        {
+          "character": "T",
+          "confidence": 0.00010461477359058335
+        },
+        {
+          "character": "j",
+          "confidence": 4.073507079738192e-05
+        },
+        {
+          "character": "2",
+          "confidence": 3.618459595600143e-05
+        }
+      ],
+      "review_status": "confident"
+    },
+    {
+      "filename": "character-scan/thin-stroke-7.png",
+      "expected": "7",
+      "mode": "all",
+      "purpose": "Compare the normalized input for a fine pen stroke.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 5372,
+        "processing": "Genuine MNIST mask enlarged, eroded, inverted and centered on white."
+      },
+      "sha256": "ab16d18ab76665dbbfecada27089d09f1ea9bceea632bb226f74c2958bea8405",
+      "http_status": 200,
+      "actual": "7",
+      "correct": true,
+      "preprocessing": {
+        "profile": "baseline",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.9873664379119873,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "7",
+          "confidence": 0.9873664379119873
+        },
+        {
+          "character": "i",
+          "confidence": 0.00535848131403327
+        },
+        {
+          "character": "j",
+          "confidence": 0.0012227273546159267
+        },
+        {
+          "character": "9",
+          "confidence": 0.001194498618133366
+        },
+        {
+          "character": "1",
+          "confidence": 0.0009687922429293394
+        }
+      ],
+      "review_status": "confident"
+    },
+    {
+      "filename": "character-scan/thick-stroke-2.png",
+      "expected": "2",
+      "mode": "all",
+      "purpose": "Compare the normalized input for a broad pen stroke.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 8108,
+        "processing": "Genuine MNIST mask enlarged, dilated, inverted and centered on white."
+      },
+      "sha256": "4957920e626588316dab7ef6ac42c5d50b00b5ed4c2ea5bc70ed1219bced0763",
+      "http_status": 200,
+      "actual": "2",
+      "correct": true,
+      "preprocessing": {
+        "profile": "baseline",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.8318285942077637,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "2",
+          "confidence": 0.8318285942077637
+        },
+        {
+          "character": "z",
+          "confidence": 0.14713634550571442
+        },
+        {
+          "character": "Z",
+          "confidence": 0.018402818590402603
+        },
+        {
+          "character": "3",
+          "confidence": 0.0012087835930287838
+        },
+        {
+          "character": "i",
+          "confidence": 0.0005168431671336293
+        }
+      ],
+      "review_status": "confident"
+    },
+    {
+      "filename": "character-scan/gray-paper-4.png",
+      "expected": "4",
+      "mode": "all",
+      "purpose": "Show adaptive scan preprocessing on mid-gray paper.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 5500,
+        "processing": "Genuine MNIST mask enlarged and composited as dark ink over mid-gray paper."
+      },
+      "sha256": "01e5cc72ffa73c7b7bd021e96a67bbdfe94fde2d780019ccdd7bd0c57d5e6ab5",
+      "http_status": 200,
+      "actual": "4",
+      "correct": true,
+      "preprocessing": {
+        "profile": "v4",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.99435955286026,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "4",
+          "confidence": 0.99435955286026
+        },
+        {
+          "character": "y",
+          "confidence": 0.0050416369922459126
+        },
+        {
+          "character": "Y",
+          "confidence": 0.0005953385261818767
+        },
+        {
+          "character": "t",
+          "confidence": 1.1930150094485725e-06
+        },
+        {
+          "character": "H",
+          "confidence": 9.010220765048871e-07
+        }
+      ],
+      "review_status": "confident"
+    },
+    {
+      "filename": "character-scan/off-center-7.png",
+      "expected": "7",
+      "mode": "all",
+      "purpose": "Show foreground cropping and recentering.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 5372,
+        "processing": "Genuine MNIST mask enlarged, inverted and positioned toward the lower-right."
+      },
+      "sha256": "4b95c073a00777d5f1e82b4da5aafbfa35f8712d2c2c9b90f09f3056333931f4",
+      "http_status": 200,
+      "actual": "7",
+      "correct": true,
+      "preprocessing": {
+        "profile": "baseline",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.9995978474617004,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "7",
+          "confidence": 0.9995978474617004
+        },
+        {
+          "character": "i",
+          "confidence": 0.0001496597978984937
+        },
+        {
+          "character": "T",
+          "confidence": 0.00010461477359058335
+        },
+        {
+          "character": "j",
+          "confidence": 4.073507079738192e-05
+        },
+        {
+          "character": "2",
+          "confidence": 3.618459595600143e-05
+        }
+      ],
+      "review_status": "confident"
+    },
+    {
+      "filename": "character-scan/rotated-2.png",
+      "expected": "2",
+      "mode": "all",
+      "purpose": "Show a small counterclockwise rotation.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 8108,
+        "processing": "Genuine MNIST mask enlarged, rotated 13 degrees counterclockwise, inverted and centered on white."
+      },
+      "sha256": "4ea40d4c96b55206aef023a4624c3be71b1f686dceaced2ac16ccd7ee7a34ecd",
+      "http_status": 200,
+      "actual": "2",
+      "correct": true,
+      "preprocessing": {
+        "profile": "baseline",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.9532070159912109,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "2",
+          "confidence": 0.9532070159912109
+        },
+        {
+          "character": "z",
+          "confidence": 0.02229013852775097
+        },
+        {
+          "character": "Z",
+          "confidence": 0.011993888765573502
+        },
+        {
+          "character": "7",
+          "confidence": 0.011302839033305645
+        },
+        {
+          "character": "i",
+          "confidence": 0.000642611354123801
+        }
+      ],
+      "review_status": "confident"
+    },
+    {
+      "filename": "character-scan/blank-paper.png",
+      "expected": null,
+      "mode": "all",
+      "purpose": "Demonstrate blank-input rejection.",
+      "provenance": {
+        "dataset": "Original synthetic blank",
+        "processing": "Solid white PNG."
+      },
+      "sha256": "693b94438a8959cf86dcdf8fb73cbb045352a32152ad9534f388c1fffe3025e4",
+      "http_status": 422,
+      "actual": null,
+      "error": "Blank or low-contrast image",
+      "correct": true,
+      "preprocessing": {
+        "profile": null,
+        "cleanup": null
+      }
+    },
+    {
+      "filename": "document-transcription/synthetic-word.png",
+      "expected": "Hello",
+      "mode": "line",
+      "purpose": "Demonstrate single-word transcription.",
+      "provenance": {
+        "dataset": "Synthetic handwriting-style text",
+        "creators": "InkSense release preparation",
+        "font": "Segoe Script (Windows)",
+        "source_url": "https://learn.microsoft.com/en-us/typography/fonts/font-faq",
+        "processing": "Original demonstration text rendered as a bitmap in Windows Segoe Script. No font file is included."
+      },
+      "sha256": "d4ae4a77521255174c18c5b74504ba4d824e0218522fde941a3311f34c7122be",
+      "actual": "Hello",
+      "http_status": 200,
+      "model": "TrOCR Small Handwritten",
+      "detected_lines": 1,
+      "correct": true,
+      "scan_default": {
+        "mode": "all",
+        "http_status": 200,
+        "actual": "w",
+        "confidence": 0.5025598406791687,
+        "alternatives": [
+          {
+            "character": "w",
+            "confidence": 0.5025598406791687
+          },
+          {
+            "character": "W",
+            "confidence": 0.17241089046001434
+          },
+          {
+            "character": "r",
+            "confidence": 0.06935310363769531
+          },
+          {
+            "character": "m",
+            "confidence": 0.06182148680090904
+          },
+          {
+            "character": "M",
+            "confidence": 0.04973277822136879
+          }
+        ],
+        "preprocessing": {
+          "profile": "baseline",
+          "cleanup": {
+            "option": "auto",
+            "trim": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "horizontal_lines": 0,
+            "vertical_lines": 0
+          }
+        },
+        "expected": null,
+        "correct": null,
+        "applicable": false
+      },
+      "preprocessing": {
+        "frame": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ruling_lines": 0,
+        "rotation_degrees": 0
+      },
+      "verification": "V5.2 Chrome Transcribe"
+    },
+    {
+      "filename": "document-transcription/synthetic-sentence.png",
+      "expected": "The fox jumps.",
+      "mode": "line",
+      "purpose": "Demonstrate single-line transcription and editable text.",
+      "provenance": {
+        "dataset": "Synthetic handwriting-style text",
+        "creators": "InkSense release preparation",
+        "font": "Segoe Script (Windows)",
+        "source_url": "https://learn.microsoft.com/en-us/typography/fonts/font-faq",
+        "processing": "Original demonstration text rendered as a bitmap in Windows Segoe Script. No font file is included."
+      },
+      "sha256": "3f5193fe35a0071950828014a783889173fa399866c42bb3da039a3b7f37481a",
+      "actual": "The fox jumps .",
+      "http_status": 200,
+      "model": "TrOCR Small Handwritten",
+      "detected_lines": 1,
+      "correct": false,
+      "scan_default": {
+        "mode": "all",
+        "http_status": 200,
+        "actual": "t",
+        "confidence": 0.2250165492296219,
+        "alternatives": [
+          {
+            "character": "t",
+            "confidence": 0.2250165492296219
+          },
+          {
+            "character": "T",
+            "confidence": 0.18652702867984772
+          },
+          {
+            "character": "f",
+            "confidence": 0.11530373245477676
+          },
+          {
+            "character": "F",
+            "confidence": 0.10630027204751968
+          },
+          {
+            "character": "I",
+            "confidence": 0.09380003064870834
+          }
+        ],
+        "preprocessing": {
+          "profile": "baseline",
+          "cleanup": {
+            "option": "auto",
+            "trim": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "horizontal_lines": 0,
+            "vertical_lines": 0
+          }
+        },
+        "expected": null,
+        "correct": null,
+        "applicable": false
+      },
+      "preprocessing": {
+        "frame": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ruling_lines": 0,
+        "rotation_degrees": 0
+      },
+      "verification": "V5.2 Chrome Transcribe"
+    },
+    {
+      "filename": "document-transcription/synthetic-multiline.png",
+      "expected": "The quick brown fox\njumps over the dog",
+      "mode": "page",
+      "purpose": "Demonstrate line detection, page transcription and PDF export.",
+      "provenance": {
+        "dataset": "Synthetic handwriting-style text",
+        "creators": "InkSense release preparation",
+        "font": "Segoe Script (Windows)",
+        "source_url": "https://learn.microsoft.com/en-us/typography/fonts/font-faq",
+        "processing": "Original demonstration text rendered as a bitmap in Windows Segoe Script. No font file is included."
+      },
+      "sha256": "bd325679ee32419e6538f72c28fccdab4c8c7a6390626fb01fb5068707b02ec6",
+      "actual": "The quick brown fox\njumps over the dog",
+      "http_status": 200,
+      "model": "TrOCR Small Handwritten",
+      "detected_lines": 2,
+      "correct": true,
+      "scan_default": {
+        "mode": "all",
+        "http_status": 200,
+        "actual": "t",
+        "confidence": 0.2347111701965332,
+        "alternatives": [
+          {
+            "character": "t",
+            "confidence": 0.2347111701965332
+          },
+          {
+            "character": "T",
+            "confidence": 0.14222851395606995
+          },
+          {
+            "character": "I",
+            "confidence": 0.1239287257194519
+          },
+          {
+            "character": "F",
+            "confidence": 0.09555252641439438
+          },
+          {
+            "character": "i",
+            "confidence": 0.09064076840877533
+          }
+        ],
+        "preprocessing": {
+          "profile": "baseline",
+          "cleanup": {
+            "option": "auto",
+            "trim": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "horizontal_lines": 0,
+            "vertical_lines": 0
+          }
+        },
+        "expected": null,
+        "correct": null,
+        "applicable": false
+      },
+      "preprocessing": {
+        "frame": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "ruling_lines": 0,
+        "rotation_degrees": -1.35
+      },
+      "verification": "V5.2 Chrome Transcribe"
+    },
+    {
+      "filename": "batch/01-digit-2.png",
+      "expected": "2",
+      "mode": "all",
+      "purpose": "Demonstrate individual labels and candidate scores in Batch.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 8108,
+        "processing": "Genuine source glyph enlarged with bicubic sampling, ink polarity reversed and centered on white paper."
+      },
+      "duplicate_of": "character-scan/digit-2.png",
+      "sha256": "c6b711d06649617b50ba64b51e40f6190610780ddb9c68e50575055c821e5bc7",
+      "http_status": 200,
+      "actual": "2",
+      "correct": true,
+      "preprocessing": {
+        "profile": "baseline",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.9700506329536438,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "2",
+          "confidence": 0.9700506329536438
+        },
+        {
+          "character": "z",
+          "confidence": 0.024750294163823128
+        },
+        {
+          "character": "Z",
+          "confidence": 0.005044263321906328
+        },
+        {
+          "character": "i",
+          "confidence": 0.00011611401714617386
+        },
+        {
+          "character": "7",
+          "confidence": 1.2230918400746305e-05
+        }
+      ],
+      "review_status": "confident",
+      "batch_default": {
+        "mode": "all",
+        "actual": "2",
+        "confidence": 0.9700506329536438,
+        "model": "EMNIST CNN V5",
+        "review_status": "confident",
+        "correct": true
+      }
+    },
+    {
+      "filename": "batch/02-digit-4.png",
+      "expected": "4",
+      "mode": "all",
+      "purpose": "Demonstrate individual labels and candidate scores in Batch.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 1178,
+        "processing": "Genuine source glyph enlarged with bicubic sampling, ink polarity reversed and centered on white paper."
+      },
+      "duplicate_of": "character-scan/digit-4.png",
+      "sha256": "e9b183ee4d6b141c198157b61ca576879cc61eda548089f249fc98b838df2b4f",
+      "http_status": 200,
+      "actual": "4",
+      "correct": true,
+      "preprocessing": {
+        "profile": "baseline",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.5724517107009888,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "4",
+          "confidence": 0.5724517107009888
+        },
+        {
+          "character": "H",
+          "confidence": 0.16537858545780182
+        },
+        {
+          "character": "y",
+          "confidence": 0.09215280413627625
+        },
+        {
+          "character": "Y",
+          "confidence": 0.07841617614030838
+        },
+        {
+          "character": "g",
+          "confidence": 0.024431901052594185
+        }
+      ],
+      "review_status": "review",
+      "batch_default": {
+        "mode": "all",
+        "actual": "4",
+        "confidence": 0.5724517107009888,
+        "model": "EMNIST CNN V5",
+        "review_status": "review",
+        "correct": true
+      }
+    },
+    {
+      "filename": "batch/03-digit-7.png",
+      "expected": "7",
+      "mode": "all",
+      "purpose": "Demonstrate individual labels and candidate scores in Batch.",
+      "provenance": {
+        "dataset": "MNIST",
+        "creators": "Yann LeCun, Corinna Cortes, Christopher Burges",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://www.tensorflow.org/api_docs/python/tf/keras/datasets/mnist/load_data",
+        "split": "official test",
+        "idx_index_zero_based": 5372,
+        "processing": "Genuine source glyph enlarged with bicubic sampling, ink polarity reversed and centered on white paper."
+      },
+      "duplicate_of": "character-scan/digit-7.png",
+      "sha256": "a032f10f64a37cf7acf5cdf9708b49eee38c2ffcaa641219f95121bfde6d3c35",
+      "http_status": 200,
+      "actual": "7",
+      "correct": true,
+      "preprocessing": {
+        "profile": "baseline",
+        "cleanup": {
+          "option": "auto",
+          "trim": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "horizontal_lines": 0,
+          "vertical_lines": 0
+        }
+      },
+      "confidence": 0.9995978474617004,
+      "model": "EMNIST CNN V5",
+      "alternatives": [
+        {
+          "character": "7",
+          "confidence": 0.9995978474617004
+        },
+        {
+          "character": "i",
+          "confidence": 0.0001496597978984937
+        },
+        {
+          "character": "T",
+          "confidence": 0.00010461477359058335
+        },
+        {
+          "character": "j",
+          "confidence": 4.073507079738192e-05
+        },
+        {
+          "character": "2",
+          "confidence": 3.618459595600143e-05
+        }
+      ],
+      "review_status": "confident",
+      "batch_default": {
+        "mode": "all",
+        "actual": "7",
+        "confidence": 0.9995978474617004,
+        "model": "EMNIST CNN V5",
+        "review_status": "confident",
+        "correct": true
+      }
+    }
+  ],
+  "verified_asset_count": 29,
+  "publication_scope": "Public source pack. Fourteen EMNIST letter PNGs remain in the locally verified 29-image pack."
+}

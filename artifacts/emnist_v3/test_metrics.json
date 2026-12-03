@@ -1,0 +1,15 @@
+{
+    "samples": 116323,
+    "accuracy": 0.8632514635970531,
+    "macro_f1": 0.7545359719543051,
+    "weighted_f1": 0.8563159092718333,
+    "top3_accuracy": 0.9892024793033192,
+    "top5_accuracy": 0.9966042829019196,
+    "mean_confidence": 0.8392829550837462,
+    "ece": 0.02611866022732371,
+    "digit_accuracy": 0.9380848786214994,
+    "uppercase_accuracy": 0.8239009762011101,
+    "lowercase_accuracy": 0.7486603348239034,
+    "correct": 100416,
+    "incorrect": 15907
+}

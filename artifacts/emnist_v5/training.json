@@ -1,0 +1,101 @@
+{
+  "config": {
+    "seed": 5125,
+    "epochs": 3,
+    "images_per_epoch": 24000,
+    "batch_size": 128,
+    "initial_lr": 0.00018,
+    "threads": 3,
+    "patience": 1,
+    "transformed_fraction": 0.72,
+    "native_teacher_weight": 0.18,
+    "development_samples": 3
+  },
+  "baseline": {
+    "native": {
+      "accuracy": 0.7535483870967742,
+      "macro_f1": 0.7364549107677189
+    },
+    "shifted": {
+      "accuracy": 0.5538709677419354,
+      "macro_f1": 0.5310279772339106
+    },
+    "development": {
+      "accuracy": 0.0,
+      "macro_f1": 0.0
+    }
+  },
+  "baseline_selection_score": 0.6107439181702344,
+  "history": [
+    {
+      "epoch": 1,
+      "images": 24000,
+      "loss": 0.8490214935938517,
+      "selection_score": 0.7099013922012735,
+      "selected": true,
+      "metrics": {
+        "native": {
+          "accuracy": 0.7558064516129033,
+          "macro_f1": 0.7404871033820605
+        },
+        "shifted": {
+          "accuracy": 0.6851612903225807,
+          "macro_f1": 0.6644143474753887
+        },
+        "development": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        }
+      },
+      "lr": 0.00018,
+      "elapsed_seconds": 29.9062605999643
+    },
+    {
+      "epoch": 2,
+      "images": 24000,
+      "loss": 0.7795496551195781,
+      "selection_score": 0.7172172900445075,
+      "selected": true,
+      "metrics": {
+        "native": {
+          "accuracy": 0.756774193548387,
+          "macro_f1": 0.7436192244328547
+        },
+        "shifted": {
+          "accuracy": 0.6954838709677419,
+          "macro_f1": 0.6760273178996242
+        },
+        "development": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        }
+      },
+      "lr": 0.000145,
+      "elapsed_seconds": 58.23646759998519
+    },
+    {
+      "epoch": 3,
+      "images": 24000,
+      "loss": 0.7908962238629659,
+      "selection_score": 0.7197353325295013,
+      "selected": true,
+      "metrics": {
+        "native": {
+          "accuracy": 0.7577419354838709,
+          "macro_f1": 0.7443997621928764
+        },
+        "shifted": {
+          "accuracy": 0.7012903225806452,
+          "macro_f1": 0.6802989755204164
+        },
+        "development": {
+          "accuracy": 1.0,
+          "macro_f1": 1.0
+        }
+      },
+      "lr": 7.500000000000002e-05,
+      "elapsed_seconds": 85.55819310003426
+    }
+  ],
+  "training_seconds": 85.55819310003426
+}

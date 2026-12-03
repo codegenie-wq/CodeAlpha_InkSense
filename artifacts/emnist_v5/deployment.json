@@ -1,0 +1,16 @@
+{
+  "production": "v5",
+  "variant": "standard",
+  "fusion": false,
+  "temperatures": {
+    "emnist": 1.1261936389925917,
+    "mnist": 1.1261936389925917
+  },
+  "eligible": [
+    "standard",
+    "stroke",
+    "center",
+    "multiview"
+  ],
+  "audit_blocks": []
+}

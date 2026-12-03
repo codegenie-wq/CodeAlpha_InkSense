@@ -1,0 +1,28 @@
+{
+    "evaluation_split": "validation",
+    "samples": 69794,
+    "accuracy": 0.8578674384617588,
+    "macro_f1": 0.7222318586464749,
+    "weighted_f1": 0.8446548262877921,
+    "top3_accuracy": 0.9883514342207067,
+    "top5_accuracy": 0.9955010459351806,
+    "mean_confidence": 0.8594988219985054,
+    "expected_calibration_error": 0.00764026503274343,
+    "correct_predictions": 59874,
+    "incorrect_predictions": 9920,
+    "category_metrics": {
+        "digits": {
+            "accuracy": 0.944557152793879,
+            "samples": 34504
+        },
+        "uppercase": {
+            "accuracy": 0.8170415453823763,
+            "samples": 18895
+        },
+        "lowercase": {
+            "accuracy": 0.7224763647453492,
+            "samples": 16395
+        }
+    },
+    "evaluation_seconds": 38.987377999932505
+}

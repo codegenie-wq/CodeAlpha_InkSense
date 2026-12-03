@@ -1,0 +1,30 @@
+{
+    "model": "InkSense CNN V3",
+    "base_model": "CNN V2",
+    "epochs": 2,
+    "learning_rate": 0.0003,
+    "class_weighting": "inverse_square_root",
+    "best_epoch": 2,
+    "best_val_accuracy": 86.1778949479898,
+    "best_val_macro_f1": 0.7548709747456442,
+    "baseline_accuracy": 85.7867438461759,
+    "baseline_macro_f1": 0.7222318586464749,
+    "macro_f1_improvement": 0.03263911609916936,
+    "training_seconds": 2011.2321314000292,
+    "history": [
+        {
+            "epoch": 1,
+            "train_accuracy": 85.30195593961837,
+            "val_accuracy": 86.33263604321289,
+            "val_macro_f1": 0.7455838998972508,
+            "val_loss": 0.38628598914350154
+        },
+        {
+            "epoch": 2,
+            "train_accuracy": 85.70584807797013,
+            "val_accuracy": 86.1778949479898,
+            "val_macro_f1": 0.7548709747456442,
+            "val_loss": 0.3873184666903951
+        }
+    ]
+}

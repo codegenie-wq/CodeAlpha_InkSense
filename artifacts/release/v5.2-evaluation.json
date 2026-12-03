@@ -1,0 +1,1421 @@
+{
+  "v4_app_aggregates": {
+    "synthetic/dev": {
+      "baseline": {
+        "samples": 372,
+        "accuracy": 0.7688172043010753,
+        "macro_f1": 0.7199645087195621,
+        "top3": 0.9919354838709677,
+        "median_ms": 4.262399976141751,
+        "p95_ms": 9.946345008211209
+      },
+      "production": {
+        "samples": 372,
+        "accuracy": 0.7688172043010753,
+        "macro_f1": 0.7199645087195621,
+        "top3": 0.9919354838709677,
+        "median_ms": 4.488950013183057,
+        "p95_ms": 11.959099979139863
+      },
+      "baseline_tta": {
+        "samples": 372,
+        "accuracy": 0.7580645161290323,
+        "macro_f1": 0.7054956387199469,
+        "top3": 0.9919354838709677,
+        "median_ms": 5.501549982000142,
+        "p95_ms": 12.480445008259267
+      },
+      "v4": {
+        "samples": 372,
+        "accuracy": 0.7688172043010753,
+        "macro_f1": 0.7318389838076744,
+        "top3": 0.9973118279569892,
+        "median_ms": 8.709800022188574,
+        "p95_ms": 20.423355017555878
+      },
+      "v4_tta": {
+        "samples": 372,
+        "accuracy": 0.7661290322580645,
+        "macro_f1": 0.7251540126540126,
+        "top3": 0.9919354838709677,
+        "median_ms": 9.888999979011714,
+        "p95_ms": 22.20386004191823
+      },
+      "v4_stroke": {
+        "samples": 372,
+        "accuracy": 0.7580645161290323,
+        "macro_f1": 0.7126919991246365,
+        "top3": 0.9946236559139785,
+        "median_ms": 8.871599973645061,
+        "p95_ms": 20.590489980531853
+      },
+      "v4_stroke_tta": {
+        "samples": 372,
+        "accuracy": 0.7634408602150538,
+        "macro_f1": 0.7201639521136672,
+        "top3": 0.9919354838709677,
+        "median_ms": 10.34695003181696,
+        "p95_ms": 22.14934494695626
+      }
+    },
+    "synthetic/holdout": {
+      "baseline": {
+        "samples": 372,
+        "accuracy": 0.7096774193548387,
+        "macro_f1": 0.6711780061100943,
+        "top3": 0.9516129032258065,
+        "median_ms": 3.728399984538555,
+        "p95_ms": 8.799284958513454
+      },
+      "production": {
+        "samples": 372,
+        "accuracy": 0.7096774193548387,
+        "macro_f1": 0.6711780061100943,
+        "top3": 0.9516129032258065,
+        "median_ms": 4.272199992556125,
+        "p95_ms": 10.38504501339048
+      },
+      "baseline_tta": {
+        "samples": 372,
+        "accuracy": 0.6854838709677419,
+        "macro_f1": 0.6377413026069771,
+        "top3": 0.9489247311827957,
+        "median_ms": 5.006249935831875,
+        "p95_ms": 10.477019991958514
+      },
+      "v4": {
+        "samples": 372,
+        "accuracy": 0.7016129032258065,
+        "macro_f1": 0.6619607779949337,
+        "top3": 0.9650537634408602,
+        "median_ms": 8.087399939540774,
+        "p95_ms": 19.640700047602877
+      },
+      "v4_tta": {
+        "samples": 372,
+        "accuracy": 0.6827956989247311,
+        "macro_f1": 0.6383852533220854,
+        "top3": 0.9650537634408602,
+        "median_ms": 9.414299973286688,
+        "p95_ms": 21.772485022665933
+      },
+      "v4_stroke": {
+        "samples": 372,
+        "accuracy": 0.6908602150537635,
+        "macro_f1": 0.6517661655232813,
+        "top3": 0.9596774193548387,
+        "median_ms": 8.526199962943792,
+        "p95_ms": 19.29367498960346
+      },
+      "v4_stroke_tta": {
+        "samples": 372,
+        "accuracy": 0.6639784946236559,
+        "macro_f1": 0.6189817665541073,
+        "top3": 0.9623655913978495,
+        "median_ms": 9.67639998998493,
+        "p95_ms": 21.749175037257373
+      }
+    },
+    "synthetic_scan/dev": {
+      "baseline": {
+        "samples": 124,
+        "accuracy": 0.016129032258064516,
+        "macro_f1": 0.0005202913631633714,
+        "top3": 0.06451612903225806,
+        "median_ms": 2.2936000023037195,
+        "p95_ms": 3.569815022638066
+      },
+      "production": {
+        "samples": 124,
+        "accuracy": 0.7419354838709677,
+        "macro_f1": 0.6791858678955451,
+        "top3": 0.9919354838709677,
+        "median_ms": 5.106149998027831,
+        "p95_ms": 7.245995063567532
+      },
+      "baseline_tta": {
+        "samples": 124,
+        "accuracy": 0.016129032258064516,
+        "macro_f1": 0.0005120327700972862,
+        "top3": 0.04838709677419355,
+        "median_ms": 3.437999985180795,
+        "p95_ms": 5.83302496233955
+      },
+      "v4": {
+        "samples": 124,
+        "accuracy": 0.7419354838709677,
+        "macro_f1": 0.6791858678955451,
+        "top3": 0.9919354838709677,
+        "median_ms": 4.81895002303645,
+        "p95_ms": 7.095634919824078
+      },
+      "v4_tta": {
+        "samples": 124,
+        "accuracy": 0.7661290322580645,
+        "macro_f1": 0.7076036866359445,
+        "top3": 0.9919354838709677,
+        "median_ms": 6.133349961601198,
+        "p95_ms": 8.609035011613742
+      },
+      "v4_stroke": {
+        "samples": 124,
+        "accuracy": 0.7419354838709677,
+        "macro_f1": 0.6791858678955451,
+        "top3": 0.9919354838709677,
+        "median_ms": 5.028950050473213,
+        "p95_ms": 6.675580091541633
+      },
+      "v4_stroke_tta": {
+        "samples": 124,
+        "accuracy": 0.7661290322580645,
+        "macro_f1": 0.7076036866359445,
+        "top3": 0.9919354838709677,
+        "median_ms": 6.18269998813048,
+        "p95_ms": 8.078464982099831
+      }
+    },
+    "synthetic_scan/holdout": {
+      "baseline": {
+        "samples": 124,
+        "accuracy": 0.016129032258064516,
+        "macro_f1": 0.0005120327700972862,
+        "top3": 0.056451612903225805,
+        "median_ms": 2.1262499503791332,
+        "p95_ms": 3.265045018633827
+      },
+      "production": {
+        "samples": 124,
+        "accuracy": 0.7016129032258065,
+        "macro_f1": 0.6517665130568354,
+        "top3": 0.967741935483871,
+        "median_ms": 4.563750000670552,
+        "p95_ms": 6.404145009582861
+      },
+      "baseline_tta": {
+        "samples": 124,
+        "accuracy": 0.016129032258064516,
+        "macro_f1": 0.0005120327700972862,
+        "top3": 0.06451612903225806,
+        "median_ms": 3.155949991196394,
+        "p95_ms": 4.7919599688611925
+      },
+      "v4": {
+        "samples": 124,
+        "accuracy": 0.7016129032258065,
+        "macro_f1": 0.6517665130568354,
+        "top3": 0.967741935483871,
+        "median_ms": 4.683249979279935,
+        "p95_ms": 6.183094985317439
+      },
+      "v4_tta": {
+        "samples": 124,
+        "accuracy": 0.6935483870967742,
+        "macro_f1": 0.6355606758832564,
+        "top3": 0.967741935483871,
+        "median_ms": 5.722699977923185,
+        "p95_ms": 7.763729995349422
+      },
+      "v4_stroke": {
+        "samples": 124,
+        "accuracy": 0.6935483870967742,
+        "macro_f1": 0.6427035330261136,
+        "top3": 0.9596774193548387,
+        "median_ms": 4.516099987085909,
+        "p95_ms": 6.048630055738613
+      },
+      "v4_stroke_tta": {
+        "samples": 124,
+        "accuracy": 0.6854838709677419,
+        "macro_f1": 0.6291858678955451,
+        "top3": 0.9596774193548387,
+        "median_ms": 6.0164499445818365,
+        "p95_ms": 7.997074985178187
+      }
+    },
+    "browser_synthetic/browser": {
+      "baseline": {
+        "samples": 6,
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "top3": 0.5,
+        "median_ms": 33.442950050812215,
+        "p95_ms": 37.431150005431846
+      },
+      "production": {
+        "samples": 6,
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "top3": 0.5,
+        "median_ms": 35.555550013668835,
+        "p95_ms": 39.46482500759885
+      },
+      "baseline_tta": {
+        "samples": 6,
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "top3": 0.5,
+        "median_ms": 32.68679999746382,
+        "p95_ms": 38.03647501626983
+      },
+      "v4": {
+        "samples": 6,
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "top3": 0.5,
+        "median_ms": 72.90515000931919,
+        "p95_ms": 75.48622495960444
+      },
+      "v4_tta": {
+        "samples": 6,
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "top3": 0.5,
+        "median_ms": 75.64450002973899,
+        "p95_ms": 92.06654992885888
+      },
+      "v4_stroke": {
+        "samples": 6,
+        "accuracy": 0.6666666666666666,
+        "macro_f1": 0.7777777777777777,
+        "top3": 0.8333333333333334,
+        "median_ms": 70.76944998698309,
+        "p95_ms": 94.27267496357672
+      },
+      "v4_stroke_tta": {
+        "samples": 6,
+        "accuracy": 0.5,
+        "macro_f1": 0.6666666666666666,
+        "top3": 0.8333333333333334,
+        "median_ms": 74.41639999160543,
+        "p95_ms": 77.44067505700514
+      }
+    }
+  },
+  "v5_1_scan": {
+    "curated demo character originals": {
+      "n": 15,
+      "before": {
+        "correct": 15,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "top3": 1.0,
+        "api_median_ms": 16.886299941688776,
+        "api_p95_ms": 40.88165996363382
+      },
+      "after": {
+        "correct": 15,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "top3": 1.0,
+        "api_median_ms": 20.58850007597357,
+        "api_p95_ms": 24.104189977515485
+      }
+    },
+    "MNIST official test clean": {
+      "n": 20,
+      "before": {
+        "correct": 17,
+        "accuracy": 0.85,
+        "macro_f1": 0.8466666666666667,
+        "top3": 0.9,
+        "api_median_ms": 8.471700013615191,
+        "api_p95_ms": 10.37585492595099
+      },
+      "after": {
+        "correct": 17,
+        "accuracy": 0.85,
+        "macro_f1": 0.8466666666666667,
+        "top3": 0.9,
+        "api_median_ms": 9.860699996352196,
+        "api_p95_ms": 11.74579497310333
+      }
+    },
+    "MNIST simulated paper development": {
+      "n": 20,
+      "before": {
+        "correct": 13,
+        "accuracy": 0.65,
+        "macro_f1": 0.7133333333333334,
+        "top3": 0.8,
+        "api_median_ms": 8.292449987493455,
+        "api_p95_ms": 11.04115498601459
+      },
+      "after": {
+        "correct": 17,
+        "accuracy": 0.85,
+        "macro_f1": 0.8799999999999999,
+        "top3": 1.0,
+        "api_median_ms": 9.67275002039969,
+        "api_p95_ms": 12.767050054389983
+      }
+    },
+    "MNIST simulated paper development, standard V4 candidate": {
+      "n": 20,
+      "before": {
+        "correct": 13,
+        "accuracy": 0.65,
+        "macro_f1": 0.7133333333333334,
+        "top3": 0.8,
+        "api_median_ms": 8.292449987493455,
+        "api_p95_ms": 11.04115498601459
+      },
+      "after": {
+        "correct": 17,
+        "accuracy": 0.85,
+        "macro_f1": 0.8799999999999999,
+        "top3": 1.0,
+        "api_median_ms": 9.566250024363399,
+        "api_p95_ms": 13.096165074966851
+      }
+    },
+    "MNIST simulated paper held-out": {
+      "n": 20,
+      "before": {
+        "correct": 12,
+        "accuracy": 0.6,
+        "macro_f1": 0.63,
+        "top3": 0.8,
+        "api_median_ms": 9.043350000865757,
+        "api_p95_ms": 20.65219006035478
+      },
+      "after": {
+        "correct": 15,
+        "accuracy": 0.75,
+        "macro_f1": 0.76,
+        "top3": 0.95,
+        "api_median_ms": 11.296799988485873,
+        "api_p95_ms": 26.809185033198446
+      }
+    },
+    "EMNIST official test clean": {
+      "n": 124,
+      "before": {
+        "correct": 89,
+        "accuracy": 0.717741935483871,
+        "macro_f1": 0.6757296466973884,
+        "top3": 0.9435483870967742,
+        "api_median_ms": 9.561099985148758,
+        "api_p95_ms": 12.313744949642569
+      },
+      "after": {
+        "correct": 89,
+        "accuracy": 0.717741935483871,
+        "macro_f1": 0.6757296466973884,
+        "top3": 0.9435483870967742,
+        "api_median_ms": 11.224699963349849,
+        "api_p95_ms": 13.596319931093602
+      }
+    },
+    "EMNIST simulated paper development": {
+      "n": 124,
+      "before": {
+        "correct": 83,
+        "accuracy": 0.6693548387096774,
+        "macro_f1": 0.6464565004887584,
+        "top3": 0.8064516129032258,
+        "api_median_ms": 10.651150019839406,
+        "api_p95_ms": 18.362505082041025
+      },
+      "after": {
+        "correct": 94,
+        "accuracy": 0.7580645161290323,
+        "macro_f1": 0.7344086021505374,
+        "top3": 0.9435483870967742,
+        "api_median_ms": 12.856399931479245,
+        "api_p95_ms": 24.36628003488294
+      }
+    },
+    "EMNIST simulated paper development, standard V4 candidate": {
+      "n": 124,
+      "before": {
+        "correct": 83,
+        "accuracy": 0.6693548387096774,
+        "macro_f1": 0.6464565004887584,
+        "top3": 0.8064516129032258,
+        "api_median_ms": 10.651150019839406,
+        "api_p95_ms": 18.362505082041025
+      },
+      "after": {
+        "correct": 94,
+        "accuracy": 0.7580645161290323,
+        "macro_f1": 0.7333333333333332,
+        "top3": 0.9435483870967742,
+        "api_median_ms": 12.929850025102496,
+        "api_p95_ms": 20.709260017611086
+      }
+    },
+    "EMNIST simulated paper held-out": {
+      "n": 124,
+      "before": {
+        "correct": 74,
+        "accuracy": 0.5967741935483871,
+        "macro_f1": 0.5595238095238094,
+        "top3": 0.8225806451612904,
+        "api_median_ms": 11.30845001898706,
+        "api_p95_ms": 16.91017994307913
+      },
+      "after": {
+        "correct": 83,
+        "accuracy": 0.6693548387096774,
+        "macro_f1": 0.6431643625192011,
+        "top3": 0.9435483870967742,
+        "api_median_ms": 13.705950055737048,
+        "api_p95_ms": 22.788380022393532
+      }
+    },
+    "synthetic handwriting-style glyphs": {
+      "n": 10,
+      "before": {
+        "correct": 7,
+        "accuracy": 0.7,
+        "macro_f1": 0.6666666666666667,
+        "top3": 0.7,
+        "api_median_ms": 10.448799992445856,
+        "api_p95_ms": 16.395904950331897
+      },
+      "after": {
+        "correct": 9,
+        "accuracy": 0.9,
+        "macro_f1": 0.9,
+        "top3": 0.9,
+        "api_median_ms": 11.540349980350584,
+        "api_p95_ms": 15.4729800124187
+      }
+    },
+    "reported screenshots (selected regressions)": {
+      "n": 6,
+      "before": {
+        "correct": 1,
+        "accuracy": 0.16666666666666666,
+        "macro_f1": 0.16666666666666666,
+        "top3": 0.16666666666666666,
+        "api_median_ms": 28.539199964143336,
+        "api_p95_ms": 31.584649957949296
+      },
+      "after": {
+        "correct": 6,
+        "accuracy": 1.0,
+        "macro_f1": 1.0,
+        "top3": 1.0,
+        "api_median_ms": 26.212750002741814,
+        "api_p95_ms": 28.885675041237846
+      }
+    },
+    "simulated development / frame": {
+      "n": 22,
+      "before": {
+        "correct": 0,
+        "accuracy": 0.0,
+        "macro_f1": 0.0,
+        "top3": 0.0,
+        "api_median_ms": 9.829300048295408,
+        "api_p95_ms": 18.64190498017706
+      },
+      "after": {
+        "correct": 15,
+        "accuracy": 0.6818181818181818,
+        "macro_f1": 0.6277777777777778,
+        "top3": 0.9545454545454546,
+        "api_median_ms": 12.18555000377819,
+        "api_p95_ms": 16.63231504498981
+      }
+    },
+    "simulated development / horizontal rules": {
+      "n": 10,
+      "before": {
+        "correct": 7,
+        "accuracy": 0.7,
+        "macro_f1": 0.6875,
+        "top3": 0.9,
+        "api_median_ms": 9.860449994448572,
+        "api_p95_ms": 11.764929990749806
+      },
+      "after": {
+        "correct": 7,
+        "accuracy": 0.7,
+        "macro_f1": 0.6875,
+        "top3": 0.9,
+        "api_median_ms": 14.746700064279139,
+        "api_p95_ms": 15.643380000256002
+      }
+    },
+    "simulated development / vertical rules": {
+      "n": 14,
+      "before": {
+        "correct": 12,
+        "accuracy": 0.8571428571428571,
+        "macro_f1": 0.8,
+        "top3": 1.0,
+        "api_median_ms": 9.650799969676882,
+        "api_p95_ms": 14.759199996478856
+      },
+      "after": {
+        "correct": 12,
+        "accuracy": 0.8571428571428571,
+        "macro_f1": 0.8,
+        "top3": 1.0,
+        "api_median_ms": 14.440650003962219,
+        "api_p95_ms": 24.783339933492236
+      }
+    },
+    "simulated development / gray shadow": {
+      "n": 20,
+      "before": {
+        "correct": 17,
+        "accuracy": 0.85,
+        "macro_f1": 0.8039215686274509,
+        "top3": 1.0,
+        "api_median_ms": 14.680100022815168,
+        "api_p95_ms": 21.219594980357222
+      },
+      "after": {
+        "correct": 17,
+        "accuracy": 0.85,
+        "macro_f1": 0.8039215686274509,
+        "top3": 1.0,
+        "api_median_ms": 16.962499998044223,
+        "api_p95_ms": 21.727624983759604
+      }
+    },
+    "simulated development / thin": {
+      "n": 22,
+      "before": {
+        "correct": 15,
+        "accuracy": 0.6818181818181818,
+        "macro_f1": 0.674074074074074,
+        "top3": 1.0,
+        "api_median_ms": 9.418799949344248,
+        "api_p95_ms": 13.87875503860414
+      },
+      "after": {
+        "correct": 15,
+        "accuracy": 0.6818181818181818,
+        "macro_f1": 0.674074074074074,
+        "top3": 1.0,
+        "api_median_ms": 10.939899948425591,
+        "api_p95_ms": 13.18182997056283
+      }
+    },
+    "simulated development / thick": {
+      "n": 22,
+      "before": {
+        "correct": 17,
+        "accuracy": 0.7727272727272727,
+        "macro_f1": 0.675,
+        "top3": 0.8636363636363636,
+        "api_median_ms": 9.965649980586022,
+        "api_p95_ms": 15.030604950152338
+      },
+      "after": {
+        "correct": 17,
+        "accuracy": 0.7727272727272727,
+        "macro_f1": 0.675,
+        "top3": 0.8636363636363636,
+        "api_median_ms": 10.928349976893514,
+        "api_p95_ms": 15.528419968904927
+      }
+    },
+    "simulated development / rotated": {
+      "n": 14,
+      "before": {
+        "correct": 12,
+        "accuracy": 0.8571428571428571,
+        "macro_f1": 0.9090909090909091,
+        "top3": 1.0,
+        "api_median_ms": 10.3911500191316,
+        "api_p95_ms": 18.452059978153557
+      },
+      "after": {
+        "correct": 12,
+        "accuracy": 0.8571428571428571,
+        "macro_f1": 0.9090909090909091,
+        "top3": 1.0,
+        "api_median_ms": 11.394799978006631,
+        "api_p95_ms": 25.15474502579309
+      }
+    },
+    "simulated development / off-center": {
+      "n": 20,
+      "before": {
+        "correct": 16,
+        "accuracy": 0.8,
+        "macro_f1": 0.7450980392156863,
+        "top3": 0.9,
+        "api_median_ms": 9.536750032566488,
+        "api_p95_ms": 18.354049994377423
+      },
+      "after": {
+        "correct": 16,
+        "accuracy": 0.8,
+        "macro_f1": 0.7450980392156863,
+        "top3": 0.9,
+        "api_median_ms": 11.283700005151331,
+        "api_p95_ms": 23.35671000182629
+      }
+    },
+    "simulated held-out / frame": {
+      "n": 18,
+      "before": {
+        "correct": 1,
+        "accuracy": 0.05555555555555555,
+        "macro_f1": 0.06666666666666667,
+        "top3": 0.05555555555555555,
+        "api_median_ms": 13.21290002670139,
+        "api_p95_ms": 22.53915003384461
+      },
+      "after": {
+        "correct": 13,
+        "accuracy": 0.7222222222222222,
+        "macro_f1": 0.6,
+        "top3": 1.0,
+        "api_median_ms": 13.682650052942336,
+        "api_p95_ms": 26.878155034501106
+      }
+    },
+    "simulated held-out / horizontal rules": {
+      "n": 11,
+      "before": {
+        "correct": 9,
+        "accuracy": 0.8181818181818182,
+        "macro_f1": 0.7777777777777778,
+        "top3": 1.0,
+        "api_median_ms": 9.929199935868382,
+        "api_p95_ms": 12.826749996747822
+      },
+      "after": {
+        "correct": 10,
+        "accuracy": 0.9090909090909091,
+        "macro_f1": 0.8888888888888888,
+        "top3": 1.0,
+        "api_median_ms": 14.69159999396652,
+        "api_p95_ms": 23.49539997521788
+      }
+    },
+    "simulated held-out / vertical rules": {
+      "n": 23,
+      "before": {
+        "correct": 15,
+        "accuracy": 0.6521739130434783,
+        "macro_f1": 0.5833333333333334,
+        "top3": 0.8695652173913043,
+        "api_median_ms": 10.585399926640093,
+        "api_p95_ms": 16.32976997643709
+      },
+      "after": {
+        "correct": 14,
+        "accuracy": 0.6086956521739131,
+        "macro_f1": 0.5925925925925926,
+        "top3": 0.9130434782608695,
+        "api_median_ms": 14.898699941113591,
+        "api_p95_ms": 61.79334003245455
+      }
+    },
+    "simulated held-out / gray shadow": {
+      "n": 22,
+      "before": {
+        "correct": 16,
+        "accuracy": 0.7272727272727273,
+        "macro_f1": 0.7291666666666666,
+        "top3": 1.0,
+        "api_median_ms": 15.446749923285097,
+        "api_p95_ms": 21.82175001944415
+      },
+      "after": {
+        "correct": 16,
+        "accuracy": 0.7272727272727273,
+        "macro_f1": 0.7291666666666666,
+        "top3": 1.0,
+        "api_median_ms": 16.727699956391007,
+        "api_p95_ms": 22.79910501092672
+      }
+    },
+    "simulated held-out / thin": {
+      "n": 19,
+      "before": {
+        "correct": 10,
+        "accuracy": 0.5263157894736842,
+        "macro_f1": 0.52,
+        "top3": 0.8421052631578947,
+        "api_median_ms": 11.568400077521801,
+        "api_p95_ms": 14.88037996459751
+      },
+      "after": {
+        "correct": 10,
+        "accuracy": 0.5263157894736842,
+        "macro_f1": 0.52,
+        "top3": 0.8421052631578947,
+        "api_median_ms": 12.079100008122623,
+        "api_p95_ms": 16.846289997920387
+      }
+    },
+    "simulated held-out / thick": {
+      "n": 20,
+      "before": {
+        "correct": 12,
+        "accuracy": 0.6,
+        "macro_f1": 0.5136507936507937,
+        "top3": 0.95,
+        "api_median_ms": 9.961400064639747,
+        "api_p95_ms": 14.41358508891426
+      },
+      "after": {
+        "correct": 12,
+        "accuracy": 0.6,
+        "macro_f1": 0.5136507936507937,
+        "top3": 0.95,
+        "api_median_ms": 12.30984996072948,
+        "api_p95_ms": 14.559480082243683
+      }
+    },
+    "simulated held-out / rotated": {
+      "n": 13,
+      "before": {
+        "correct": 10,
+        "accuracy": 0.7692307692307693,
+        "macro_f1": 0.7666666666666666,
+        "top3": 1.0,
+        "api_median_ms": 9.998199995607138,
+        "api_p95_ms": 13.455660035833716
+      },
+      "after": {
+        "correct": 10,
+        "accuracy": 0.7692307692307693,
+        "macro_f1": 0.7666666666666666,
+        "top3": 1.0,
+        "api_median_ms": 11.076000053435564,
+        "api_p95_ms": 19.160399958491325
+      }
+    },
+    "simulated held-out / off-center": {
+      "n": 18,
+      "before": {
+        "correct": 13,
+        "accuracy": 0.7222222222222222,
+        "macro_f1": 0.75,
+        "top3": 0.8888888888888888,
+        "api_median_ms": 9.849750029388815,
+        "api_p95_ms": 13.567784987390036
+      },
+      "after": {
+        "correct": 13,
+        "accuracy": 0.7222222222222222,
+        "macro_f1": 0.75,
+        "top3": 0.8888888888888888,
+        "api_median_ms": 11.1602499964647,
+        "api_p95_ms": 17.014710017247122
+      }
+    }
+  },
+  "v5_2_transcribe": {
+    "held_out_synthetic_n": 9,
+    "aggregate": {
+      "before": {
+        "character_error_rate": 0.8074324324324325,
+        "strict_word_error_rate": 1.7818181818181817,
+        "lexical_word_error_rate": 1.5357142857142858,
+        "median_ms": 1619.2230000160635,
+        "p95_ms": 3473.088219971396
+      },
+      "after": {
+        "character_error_rate": 0.11486486486486487,
+        "strict_word_error_rate": 0.6181818181818182,
+        "lexical_word_error_rate": 0.14285714285714285,
+        "median_ms": 1879.292399971746,
+        "p95_ms": 2058.3103200420737
+      }
+    },
+    "held_out_synthetic": [
+      {
+        "id": "plain-black",
+        "expected": "Clouds drifted over the bay.",
+        "layout": "line",
+        "before": {
+          "text": "clouds drifted over the bay .",
+          "boxes": [
+            [
+              0,
+              0,
+              1102,
+              255
+            ]
+          ],
+          "latency_ms": 1235.4278999846429,
+          "char_edits": 2,
+          "word_edits": 3,
+          "char_count": 28,
+          "word_count": 5,
+          "cer": 0.07142857142857142,
+          "wer": 0.6,
+          "lexical_word_edits": 0,
+          "lexical_word_count": 5,
+          "lexical_wer": 0.0
+        },
+        "after": {
+          "http_status": 200,
+          "text": "Clouds drifted over the bay .",
+          "boxes": [
+            [
+              54,
+              59,
+              1012,
+              144
+            ]
+          ],
+          "latency_ms": 1064.1938000917435,
+          "cleanup": {
+            "frame": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ruling_lines": 0,
+            "rotation_degrees": 0.0
+          },
+          "auto_page": false,
+          "char_edits": 1,
+          "word_edits": 2,
+          "char_count": 28,
+          "word_count": 5,
+          "cer": 0.03571428571428571,
+          "wer": 0.4,
+          "lexical_word_edits": 0,
+          "lexical_word_count": 5,
+          "lexical_wer": 0.0
+        }
+      },
+      {
+        "id": "ruled-blue",
+        "expected": "The library closes at seven.",
+        "layout": "line",
+        "before": {
+          "text": "a b c d e f g h i j k l h i j k l h o",
+          "boxes": [
+            [
+              0,
+              0,
+              1096,
+              255
+            ]
+          ],
+          "latency_ms": 1796.111200004816,
+          "char_edits": 32,
+          "word_edits": 19,
+          "char_count": 28,
+          "word_count": 5,
+          "cer": 1.1428571428571428,
+          "wer": 3.8,
+          "lexical_word_edits": 19,
+          "lexical_word_count": 5,
+          "lexical_wer": 3.8
+        },
+        "after": {
+          "http_status": 200,
+          "text": "The library' closes at seven :",
+          "boxes": [
+            [
+              62,
+              54,
+              1004,
+              137
+            ]
+          ],
+          "latency_ms": 1210.8967000385746,
+          "cleanup": {
+            "frame": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ruling_lines": 4,
+            "rotation_degrees": 0.0
+          },
+          "auto_page": false,
+          "char_edits": 3,
+          "word_edits": 3,
+          "char_count": 28,
+          "word_count": 5,
+          "cer": 0.10714285714285714,
+          "wer": 0.6,
+          "lexical_word_edits": 0,
+          "lexical_word_count": 5,
+          "lexical_wer": 0.0
+        }
+      },
+      {
+        "id": "ruled-border-list",
+        "expected": "Peaches\nOats\nCheese",
+        "layout": "page",
+        "before": {
+          "text": "women -",
+          "boxes": [
+            [
+              0,
+              0,
+              880,
+              424
+            ]
+          ],
+          "latency_ms": 600.1081999856979,
+          "char_edits": 18,
+          "word_edits": 3,
+          "char_count": 19,
+          "word_count": 3,
+          "cer": 0.9473684210526315,
+          "wer": 1.0,
+          "lexical_word_edits": 3,
+          "lexical_word_count": 3,
+          "lexical_wer": 1.0
+        },
+        "after": {
+          "http_status": 200,
+          "text": "Peaches\nOats\ncheese",
+          "boxes": [
+            [
+              57,
+              62,
+              345,
+              133
+            ],
+            [
+              61,
+              176,
+              229,
+              245
+            ],
+            [
+              69,
+              286,
+              310,
+              357
+            ]
+          ],
+          "latency_ms": 1904.8160000238568,
+          "cleanup": {
+            "frame": [
+              23,
+              22,
+              23,
+              22
+            ],
+            "ruling_lines": 7,
+            "rotation_degrees": 0.0
+          },
+          "auto_page": false,
+          "char_edits": 1,
+          "word_edits": 1,
+          "char_count": 19,
+          "word_count": 3,
+          "cer": 0.05263157894736842,
+          "wer": 0.3333333333333333,
+          "lexical_word_edits": 0,
+          "lexical_word_count": 3,
+          "lexical_wer": 0.0
+        }
+      },
+      {
+        "id": "plain-blue-note",
+        "expected": "We booked a table for four.\nMeet me outside the cafe.",
+        "layout": "page",
+        "before": {
+          "text": "displaystyle x_ 0_ 0_ 0_ 0_ 0_ 0_ 0_ 0_ 0_ 0_ 0_ 0\na b c d e f g h. It is a similar time . It is very very",
+          "boxes": [
+            [
+              51,
+              56,
+              985,
+              146
+            ],
+            [
+              59,
+              169,
+              920,
+              258
+            ]
+          ],
+          "latency_ms": 4472.845099982806,
+          "char_edits": 88,
+          "word_edits": 31,
+          "char_count": 53,
+          "word_count": 11,
+          "cer": 1.6603773584905661,
+          "wer": 2.8181818181818183,
+          "lexical_word_edits": 30,
+          "lexical_word_count": 11,
+          "lexical_wer": 2.727272727272727
+        },
+        "after": {
+          "http_status": 200,
+          "text": "We booked a table for four .\nMeet me outside the cafe .",
+          "boxes": [
+            [
+              53,
+              58,
+              983,
+              144
+            ],
+            [
+              60,
+              171,
+              918,
+              256
+            ]
+          ],
+          "latency_ms": 1891.5102999890223,
+          "cleanup": {
+            "frame": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ruling_lines": 0,
+            "rotation_degrees": 0.0
+          },
+          "auto_page": false,
+          "char_edits": 2,
+          "word_edits": 4,
+          "char_count": 53,
+          "word_count": 11,
+          "cer": 0.03773584905660377,
+          "wer": 0.36363636363636365,
+          "lexical_word_edits": 0,
+          "lexical_word_count": 11,
+          "lexical_wer": 0.0
+        }
+      },
+      {
+        "id": "rotated-ruled-note",
+        "expected": "Hang your coat by the stairs.\nThe kitchen window is open.",
+        "layout": "page",
+        "before": {
+          "text": "# Savage Johnson won the third season\nthe election window . is opposed",
+          "boxes": [
+            [
+              47,
+              36,
+              1098,
+              158
+            ],
+            [
+              63,
+              158,
+              1080,
+              259
+            ]
+          ],
+          "latency_ms": 1843.1381999980658,
+          "char_edits": 39,
+          "word_edits": 10,
+          "char_count": 57,
+          "word_count": 11,
+          "cer": 0.6842105263157895,
+          "wer": 0.9090909090909091,
+          "lexical_word_edits": 8,
+          "lexical_word_count": 11,
+          "lexical_wer": 0.7272727272727273
+        },
+        "after": {
+          "http_status": 200,
+          "text": "Hang your coat by the stairs .\nThe kitchen window is open .",
+          "boxes": [
+            [
+              59,
+              53,
+              1090,
+              141
+            ],
+            [
+              68,
+              165,
+              1071,
+              251
+            ]
+          ],
+          "latency_ms": 1984.1325000161305,
+          "cleanup": {
+            "frame": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ruling_lines": 5,
+            "rotation_degrees": -2.05
+          },
+          "auto_page": false,
+          "char_edits": 2,
+          "word_edits": 4,
+          "char_count": 57,
+          "word_count": 11,
+          "cer": 0.03508771929824561,
+          "wer": 0.36363636363636365,
+          "lexical_word_edits": 0,
+          "lexical_word_count": 11,
+          "lexical_wer": 0.0
+        }
+      },
+      {
+        "id": "rotated-shopping-list",
+        "expected": "Limes\nRice\nCelery",
+        "layout": "page",
+        "before": {
+          "text": "James . .",
+          "boxes": [
+            [
+              0,
+              0,
+              880,
+              424
+            ]
+          ],
+          "latency_ms": 713.9718000544235,
+          "char_edits": 14,
+          "word_edits": 3,
+          "char_count": 17,
+          "word_count": 3,
+          "cer": 0.8235294117647058,
+          "wer": 1.0,
+          "lexical_word_edits": 3,
+          "lexical_word_count": 3,
+          "lexical_wer": 1.0
+        },
+        "after": {
+          "http_status": 200,
+          "text": "( i.nnes .\nrice\ncelery",
+          "boxes": [
+            [
+              62,
+              57,
+              221,
+              110
+            ],
+            [
+              64,
+              169,
+              181,
+              222
+            ],
+            [
+              73,
+              284,
+              239,
+              356
+            ]
+          ],
+          "latency_ms": 2107.762200059369,
+          "cleanup": {
+            "frame": [
+              23,
+              23,
+              24,
+              23
+            ],
+            "ruling_lines": 7,
+            "rotation_degrees": 2.75
+          },
+          "auto_page": false,
+          "char_edits": 9,
+          "word_edits": 5,
+          "char_count": 17,
+          "word_count": 3,
+          "cer": 0.5294117647058824,
+          "wer": 1.6666666666666667,
+          "lexical_word_edits": 2,
+          "lexical_word_count": 3,
+          "lexical_wer": 0.6666666666666666
+        }
+      },
+      {
+        "id": "uncommon-words",
+        "expected": "Quokka, feldspar, and sycamore.",
+        "layout": "line",
+        "before": {
+          "text": "a b c d e f g h e f g h i j k l h i j",
+          "boxes": [
+            [
+              0,
+              0,
+              1264,
+              255
+            ]
+          ],
+          "latency_ms": 1973.4528999542817,
+          "char_edits": 33,
+          "word_edits": 19,
+          "char_count": 31,
+          "word_count": 4,
+          "cer": 1.064516129032258,
+          "wer": 4.75,
+          "lexical_word_edits": 19,
+          "lexical_word_count": 4,
+          "lexical_wer": 4.75
+        },
+        "after": {
+          "http_status": 200,
+          "text": "Quotkha , Feldspar , and sycarmore .",
+          "boxes": [
+            [
+              57,
+              64,
+              1170,
+              140
+            ]
+          ],
+          "latency_ms": 1448.250100016594,
+          "cleanup": {
+            "frame": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ruling_lines": 4,
+            "rotation_degrees": 0.0
+          },
+          "auto_page": false,
+          "char_edits": 7,
+          "word_edits": 6,
+          "char_count": 31,
+          "word_count": 4,
+          "cer": 0.22580645161290322,
+          "wer": 1.5,
+          "lexical_word_edits": 2,
+          "lexical_word_count": 4,
+          "lexical_wer": 0.5
+        }
+      },
+      {
+        "id": "punctuation-descenders",
+        "expected": "Is it $2.75?\nYes, bring a bag!",
+        "layout": "page",
+        "before": {
+          "text": "In the STEP .\nYes , bring a bag !",
+          "boxes": [
+            [
+              0,
+              59,
+              880,
+              136
+            ],
+            [
+              0,
+              165,
+              880,
+              257
+            ]
+          ],
+          "latency_ms": 1619.2230000160635,
+          "char_edits": 12,
+          "word_edits": 8,
+          "char_count": 30,
+          "word_count": 7,
+          "cer": 0.4,
+          "wer": 1.1428571428571428,
+          "lexical_word_edits": 4,
+          "lexical_word_count": 8,
+          "lexical_wer": 0.5
+        },
+        "after": {
+          "http_status": 200,
+          "text": "1st 42. 753\nYes , bring a bag !",
+          "boxes": [
+            [
+              58,
+              62,
+              438,
+              133
+            ],
+            [
+              62,
+              170,
+              628,
+              252
+            ]
+          ],
+          "latency_ms": 1879.292399971746,
+          "cleanup": {
+            "frame": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ruling_lines": 5,
+            "rotation_degrees": 0.0
+          },
+          "auto_page": false,
+          "char_edits": 8,
+          "word_edits": 7,
+          "char_count": 30,
+          "word_count": 7,
+          "cer": 0.26666666666666666,
+          "wer": 1.0,
+          "lexical_word_edits": 4,
+          "lexical_word_count": 8,
+          "lexical_wer": 0.5
+        }
+      },
+      {
+        "id": "tilted-plain",
+        "expected": "Drivers should use the side gate.",
+        "layout": "line",
+        "before": {
+          "text": "Drivers should use the side gate .",
+          "boxes": [
+            [
+              0,
+              0,
+              989,
+              255
+            ]
+          ],
+          "latency_ms": 888.2973999716341,
+          "char_edits": 1,
+          "word_edits": 2,
+          "char_count": 33,
+          "word_count": 6,
+          "cer": 0.030303030303030304,
+          "wer": 0.3333333333333333,
+          "lexical_word_edits": 0,
+          "lexical_word_count": 6,
+          "lexical_wer": 0.0
+        },
+        "after": {
+          "http_status": 200,
+          "text": "Drivers should use the side gate .",
+          "boxes": [
+            [
+              55,
+              55,
+              894,
+              127
+            ]
+          ],
+          "latency_ms": 1323.3339000726119,
+          "cleanup": {
+            "frame": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "ruling_lines": 0,
+            "rotation_degrees": -3.48
+          },
+          "auto_page": false,
+          "char_edits": 1,
+          "word_edits": 2,
+          "char_count": 33,
+          "word_count": 6,
+          "cer": 0.030303030303030304,
+          "wer": 0.3333333333333333,
+          "lexical_word_edits": 0,
+          "lexical_word_count": 6,
+          "lexical_wer": 0.0
+        }
+      }
+    ]
+  }
+}
